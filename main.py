@@ -1,17 +1,3 @@
-# sprt_analyzer_app_v2.py
-# SPRT Analyzer 2.0 — PyQt6 app com dark mode, sliders interativos (preview em tempo real),
-# janela de explicações e compatível com PyInstaller.
-#
-# Salve como sprt_analyzer_app_v2.py e rode:
-#   python sprt_analyzer_app_v2.py
-#
-# Requer: PyQt6, numpy, scipy, matplotlib, qdarkstyle (qdarkstyle opcional)
-#
-# Observações:
-# - O preview em tempo real usa uma simulação reduzida (preview_players) para ser responsivo.
-# - O botão "Rodar Simulação (completa)" faz a simulação com o N definido.
-# - Use pyinstaller --onefile --windowed sprt_analyzer_app_v2.py para gerar .exe.
-
 import sys, math, datetime, csv
 import numpy as np
 from scipy.stats import binom
